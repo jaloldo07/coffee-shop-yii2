@@ -1,0 +1,45 @@
+# Yii2 Runtime
+/frontend/runtime/
+/backend/runtime/
+/console/runtime/
+
+# Yii2 Assets
+/frontend/web/assets/
+/backend/web/assets/
+
+# Local Configs (sensitive!)
+/common/config/main-local.php
+/frontend/config/main-local.php
+/backend/config/main-local.php
+/console/config/main-local.php
+/common/config/params-local.php
+/frontend/config/params-local.php
+/backend/config/params-local.php
+/console/config/params-local.php
+
+# Uploads (user files)
+/frontend/web/uploads/*
+!/frontend/web/uploads/.gitkeep
+
+# Composer
+/vendor/
+composer.phar
+
+# IDE
+.idea
+.vscode
+nbproject
+.buildpath
+.project
+.settings
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Testing
+phpunit.phar
+/phpunit.xml
+
+# Vagrant
+/.vagrant
